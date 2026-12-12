@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-postgresql-ha-transport",
+  "title": "UnlimitedBD PostgreSQL HA Transport",
+  "summary": "Probe an explicitly authorized PostgreSQL endpoint using its SSLRequest negotiation and certificate-verified TLS handshake, without authenticating or sending SQL.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Explicit DNS host, port, optional trusted CA bundle, fixture negotiation outcomes or live probe.",
+    "outputs": "SSL negotiation result and certificate-verified TLS status.",
+    "limitations": "Transport diagnostic only. No database authentication, replication lag check, SQL execution, failover, promotion or proof that PostgreSQL is ready. No scanning; one operator-approved endpoint."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "postgresql",
+    "ha",
+    "replication",
+    "tls",
+    "health-check",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Postgresql",
+    "#Ha",
+    "#Replication",
+    "#Tls",
+    "#HealthCheck",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Probe an explicitly authorized PostgreSQL endpoint using its SSLRequest negotiation and certificate-verified TLS handshake, without authenticating or sending SQL. Inputs: Explicit DNS host, port, optional trusted CA bundle, fixture negotiation outcomes or live probe. Outputs: SSL negotiation result and certificate-verified TLS status. Limits: Transport diagnostic only. No database authentication, replication lag check, SQL execution, failover, promotion or proof that PostgreSQL is ready. No scanning; one operator-approved endpoint.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

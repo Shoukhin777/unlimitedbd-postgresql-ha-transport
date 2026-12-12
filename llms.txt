@@ -1,0 +1,18 @@
+# UnlimitedBD PostgreSQL HA Transport
+
+> Probe an explicitly authorized PostgreSQL endpoint using its SSLRequest negotiation and certificate-verified TLS handshake, without authenticating or sending SQL.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Explicit DNS host, port, optional trusted CA bundle, fixture negotiation outcomes or live probe.
+
+Outputs: SSL negotiation result and certificate-verified TLS status.
+
+Limits: Transport diagnostic only. No database authentication, replication lag check, SQL execution, failover, promotion or proof that PostgreSQL is ready. No scanning; one operator-approved endpoint.
